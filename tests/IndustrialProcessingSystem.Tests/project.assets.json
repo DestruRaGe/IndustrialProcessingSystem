@@ -1,0 +1,45 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {}
+  },
+  "libraries": {},
+  "projectFileDependencyGroups": {
+    "net8.0": []
+  },
+  "packageFolders": {},
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectName": "IndustrialProcessingSystem",
+      "projectUniqueName": "/home/claude/IndustrialProcessingSystem/src/IndustrialProcessingSystem/IndustrialProcessingSystem.csproj",
+      "projectPath": "/home/claude/IndustrialProcessingSystem/src/IndustrialProcessingSystem/IndustrialProcessingSystem.csproj",
+      "packagesPath": "/root/.nuget/packages/",
+      "outputPath": "/home/claude/IndustrialProcessingSystem/src/IndustrialProcessingSystem/obj/",
+      "projectStyle": "PackageReference",
+      "originalTargetFrameworks": ["net8.0"],
+      "sources": {},
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {}
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [],
+        "assetTargetFallback": false,
+        "warn": false,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": ""
+      }
+    }
+  }
+}

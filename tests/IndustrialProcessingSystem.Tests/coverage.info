@@ -1,0 +1,571 @@
+SF:C:\Users\stefa\Downloads\IndustrialProcessingSystem\src\IndustrialProcessingSystem\Program.cs
+FN:4,System.Void Program::<Main>$(System.String[])
+FNDA:0,System.Void Program::<Main>$(System.String[])
+DA:5,0
+DA:10,0
+DA:11,0
+DA:12,0
+DA:13,0
+DA:14,0
+DA:15,0
+DA:16,0
+DA:17,0
+DA:21,0
+DA:22,0
+DA:23,0
+DA:24,0
+DA:27,0
+DA:28,0
+DA:30,0
+DA:31,0
+DA:32,0
+DA:33,0
+DA:35,0
+DA:36,0
+DA:37,0
+DA:38,0
+DA:39,0
+DA:40,0
+DA:41,0
+DA:44,0
+DA:46,0
+DA:47,0
+DA:49,0
+DA:50,0
+DA:51,0
+DA:52,0
+DA:53,0
+DA:54,0
+DA:55,0
+DA:56,0
+DA:57,0
+DA:58,0
+DA:59,0
+DA:60,0
+DA:61,0
+DA:62,0
+DA:63,0
+DA:64,0
+DA:65,0
+DA:66,0
+DA:67,0
+DA:68,0
+DA:69,0
+DA:70,0
+DA:71,0
+DA:72,0
+DA:73,0
+DA:74,0
+DA:75,0
+DA:76,0
+DA:77,0
+DA:78,0
+DA:79,0
+DA:80,0
+DA:81,0
+DA:82,0
+DA:83,0
+DA:84,0
+DA:86,0
+DA:88,0
+DA:89,0
+DA:92,0
+DA:94,0
+DA:95,0
+DA:97,0
+BRDA:27,429,1,0
+BRDA:32,263,0,0
+BRDA:32,263,1,0
+BRDA:27,429,0,0
+BRDA:52,524,1,0
+BRDA:57,39,0,0
+BRDA:57,39,1,0
+BRDA:57,53,0,0
+BRDA:57,53,1,0
+BRDA:66,167,0,0
+BRDA:66,167,1,0
+BRDA:52,524,0,0
+LF:72
+LH:0
+BRF:12
+BRH:0
+FNF:1
+FNH:0
+end_of_record
+SF:C:\Users\stefa\Downloads\IndustrialProcessingSystem\src\IndustrialProcessingSystem\Processing\ProcessingSystem.cs
+FN:87,IndustrialProcessingSystem.Models.JobHandle IndustrialProcessingSystem.Processing.ProcessingSystem::Submit(IndustrialProcessingSystem.Models.Job)
+FNDA:219,IndustrialProcessingSystem.Models.JobHandle IndustrialProcessingSystem.Processing.ProcessingSystem::Submit(IndustrialProcessingSystem.Models.Job)
+DA:88,219
+DA:89,219
+DA:90,219
+DA:92,219
+DA:93,1
+DA:96,218
+DA:97,1
+DA:99,217
+DA:100,217
+DA:102,217
+DA:103,217
+DA:104,217
+DA:106,217
+DA:107,217
+DA:109,217
+DA:111,219
+BRDA:92,41,0,1
+BRDA:93,62,0,0
+BRDA:93,62,1,1
+BRDA:92,41,1,218
+BRDA:96,102,0,1
+BRDA:96,102,1,217
+FN:114,System.Collections.Generic.IEnumerable`1<IndustrialProcessingSystem.Models.Job> IndustrialProcessingSystem.Processing.ProcessingSystem::GetTopJobs(System.Int32)
+FNDA:2,System.Collections.Generic.IEnumerable`1<IndustrialProcessingSystem.Models.Job> IndustrialProcessingSystem.Processing.ProcessingSystem::GetTopJobs(System.Int32)
+DA:115,2
+DA:116,2
+DA:117,2
+DA:118,2
+DA:119,4
+DA:120,2
+DA:121,3
+DA:122,2
+DA:124,2
+FN:127,IndustrialProcessingSystem.Models.Job IndustrialProcessingSystem.Processing.ProcessingSystem::GetJob(System.Guid)
+FNDA:2,IndustrialProcessingSystem.Models.Job IndustrialProcessingSystem.Processing.ProcessingSystem::GetJob(System.Guid)
+DA:128,2
+DA:129,2
+DA:130,2
+DA:131,2
+FN:225,System.Threading.Tasks.Task`1<System.Int32> IndustrialProcessingSystem.Processing.ProcessingSystem::ExecuteJobAsync(IndustrialProcessingSystem.Models.Job,System.Threading.CancellationToken)
+FNDA:18,System.Threading.Tasks.Task`1<System.Int32> IndustrialProcessingSystem.Processing.ProcessingSystem::ExecuteJobAsync(IndustrialProcessingSystem.Models.Job,System.Threading.CancellationToken)
+DA:226,18
+DA:227,18
+DA:228,1
+DA:229,17
+DA:230,0
+DA:231,18
+BRDA:226,12,0,17
+BRDA:226,12,1,1
+BRDA:226,18,1,17
+BRDA:226,18,0,0
+FN:235,System.Threading.Tasks.Task`1<System.Int32> IndustrialProcessingSystem.Processing.ProcessingSystem::ExecutePrimeAsync(System.String,System.Threading.CancellationToken)
+FNDA:2,System.Threading.Tasks.Task`1<System.Int32> IndustrialProcessingSystem.Processing.ProcessingSystem::ExecutePrimeAsync(System.String,System.Threading.CancellationToken)
+DA:236,2
+DA:237,2
+DA:239,2
+DA:240,2
+DA:241,2
+DA:242,2
+DA:243,2
+DA:244,2
+DA:245,2
+DA:246,2
+DA:247,2
+DA:248,4
+DA:249,4
+DA:250,304
+DA:251,148
+DA:252,148
+DA:253,188
+DA:254,148
+DA:255,4
+DA:256,6
+DA:257,2
+DA:258,2
+DA:259,4
+DA:260,2
+BRDA:250,63,1,148
+BRDA:253,38,0,40
+BRDA:253,38,1,148
+BRDA:250,63,0,4
+FN:264,System.Threading.Tasks.Task`1<System.Int32> IndustrialProcessingSystem.Processing.ProcessingSystem::ExecuteIOAsync(System.String,System.Threading.CancellationToken)
+FNDA:18,System.Threading.Tasks.Task`1<System.Int32> IndustrialProcessingSystem.Processing.ProcessingSystem::ExecuteIOAsync(System.String,System.Threading.CancellationToken)
+DA:265,18
+DA:266,18
+DA:267,18
+DA:268,18
+DA:269,16
+DA:270,34
+FN:273,System.ValueTuple`2<System.Int32,System.Int32> IndustrialProcessingSystem.Processing.ProcessingSystem::ParsePrimePayload(System.String)
+FNDA:5,System.ValueTuple`2<System.Int32,System.Int32> IndustrialProcessingSystem.Processing.ProcessingSystem::ParsePrimePayload(System.String)
+DA:274,5
+DA:275,5
+DA:276,5
+DA:277,5
+DA:278,5
+DA:279,5
+DA:280,5
+FN:283,System.Int32 IndustrialProcessingSystem.Processing.ProcessingSystem::ParseIOPayload(System.String)
+FNDA:19,System.Int32 IndustrialProcessingSystem.Processing.ProcessingSystem::ParseIOPayload(System.String)
+DA:284,19
+DA:285,19
+DA:286,19
+FN:303,System.Boolean IndustrialProcessingSystem.Processing.ProcessingSystem::IsPrime(System.Int32)
+FNDA:157,System.Boolean IndustrialProcessingSystem.Processing.ProcessingSystem::IsPrime(System.Int32)
+DA:304,157
+DA:305,159
+DA:306,158
+DA:307,228
+DA:308,328
+DA:309,158
+DA:310,41
+DA:311,157
+BRDA:305,7,0,2
+BRDA:305,7,1,155
+BRDA:306,19,0,3
+BRDA:306,19,1,152
+BRDA:307,33,0,76
+BRDA:307,33,1,76
+BRDA:308,85,1,123
+BRDA:309,55,0,35
+BRDA:309,55,1,88
+BRDA:308,85,0,41
+FN:314,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem::RecordCompletion(IndustrialProcessingSystem.Models.Job,System.Boolean,System.Double)
+FNDA:14,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem::RecordCompletion(IndustrialProcessingSystem.Models.Job,System.Boolean,System.Double)
+DA:315,14
+DA:316,14
+DA:317,14
+DA:318,14
+FN:321,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem::GenerateReport(System.String)
+FNDA:14,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem::GenerateReport(System.String)
+DA:322,14
+DA:324,14
+DA:325,14
+DA:328,14
+DA:329,14
+DA:330,14
+DA:331,14
+DA:332,14
+DA:335,14
+DA:336,14
+DA:337,14
+DA:338,14
+DA:339,14
+DA:341,14
+DA:342,14
+DA:343,14
+DA:344,28
+DA:345,14
+DA:347,14
+DA:348,14
+DA:349,0
+DA:350,0
+DA:351,0
+DA:352,14
+DA:355,14
+DA:356,14
+DA:357,14
+DA:358,14
+DA:359,14
+DA:360,14
+DA:361,14
+DA:362,14
+DA:363,14
+DA:364,14
+DA:365,14
+DA:366,14
+DA:367,14
+DA:368,14
+DA:369,14
+DA:370,14
+DA:371,14
+DA:372,14
+DA:373,14
+DA:374,14
+DA:375,14
+DA:377,14
+DA:378,14
+DA:379,14
+DA:381,14
+DA:382,14
+BRDA:377,745,0,0
+BRDA:377,745,1,14
+FN:399,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem::Dispose()
+FNDA:15,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem::Dispose()
+DA:400,15
+DA:401,15
+DA:402,15
+DA:404,15
+DA:405,15
+DA:406,15
+DA:407,15
+DA:408,15
+DA:409,15
+DA:410,15
+BRDA:401,9,1,15
+BRDA:401,9,0,15
+FN:77,System.Threading.Tasks.Task IndustrialProcessingSystem.Processing.ProcessingSystem::<.ctor>b__23_3()
+FNDA:48,System.Threading.Tasks.Task IndustrialProcessingSystem.Processing.ProcessingSystem::<.ctor>b__23_3()
+DA:78,48
+FN:81,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem::<.ctor>b__23_2(System.Object,System.Timers.ElapsedEventArgs)
+FNDA:15,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem::<.ctor>b__23_2(System.Object,System.Timers.ElapsedEventArgs)
+DA:82,15
+FN:15,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem::.ctor(System.Int32,System.Int32,System.String,System.Int32)
+FNDA:15,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem::.ctor(System.Int32,System.Int32,System.String,System.Int32)
+DA:16,15
+DA:17,15
+DA:18,15
+DA:21,15
+DA:24,15
+DA:25,15
+DA:28,15
+DA:29,15
+DA:32,15
+DA:38,15
+DA:41,15
+DA:49,15
+DA:50,15
+DA:51,15
+DA:52,15
+DA:53,15
+DA:54,15
+DA:55,15
+DA:56,15
+DA:57,15
+DA:60,15
+DA:61,12
+DA:62,27
+DA:63,27
+DA:64,27
+DA:66,15
+DA:67,6
+DA:68,15
+DA:69,6
+DA:70,6
+DA:71,6
+DA:72,6
+DA:73,0
+DA:74,21
+DA:77,78
+DA:81,15
+DA:83,15
+DA:84,15
+BRDA:77,235,1,24
+BRDA:77,235,0,15
+FN:180,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem/<>c::<ProcessWithRetryAsync>b__28_0(System.Threading.Tasks.Task`1<System.Int32>)
+FNDA:14,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem/<>c::<ProcessWithRetryAsync>b__28_0(System.Threading.Tasks.Task`1<System.Int32>)
+DA:181,14
+FN:385,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem/<LogAsync>d__38::MoveNext()
+FNDA:18,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem/<LogAsync>d__38::MoveNext()
+DA:386,18
+DA:387,18
+DA:389,11
+DA:390,11
+DA:391,11
+DA:393,11
+DA:394,11
+DA:395,9
+DA:396,9
+FN:160,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem/<ProcessWithRetryAsync>d__28::MoveNext()
+FNDA:18,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem/<ProcessWithRetryAsync>d__28::MoveNext()
+DA:161,18
+DA:162,18
+DA:163,18
+DA:164,18
+DA:167,18
+DA:168,18
+DA:169,18
+DA:170,18
+DA:172,18
+DA:173,18
+DA:175,18
+DA:176,6
+DA:177,6
+DA:179,6
+DA:182,6
+DA:184,12
+DA:185,12
+DA:186,12
+DA:187,18
+DA:188,0
+DA:189,0
+DA:190,0
+DA:191,0
+DA:192,0
+DA:193,0
+DA:195,18
+DA:196,6
+DA:197,6
+DA:198,4
+DA:200,4
+DA:202,4
+DA:203,4
+DA:204,4
+DA:205,4
+DA:206,4
+DA:207,4
+DA:209,2
+DA:211,2
+DA:212,2
+DA:213,2
+DA:214,2
+DA:215,6
+DA:217,12
+DA:218,12
+DA:219,12
+DA:220,12
+DA:221,12
+DA:222,18
+BRDA:175,312,0,6
+BRDA:175,312,1,12
+BRDA:195,787,0,6
+BRDA:197,806,0,4
+BRDA:200,824,0,0
+BRDA:200,824,1,4
+BRDA:197,806,1,2
+BRDA:213,1096,0,0
+BRDA:213,1096,1,2
+BRDA:195,787,1,12
+BRDA:220,1226,0,0
+BRDA:220,1226,1,12
+FN:289,System.Boolean IndustrialProcessingSystem.Processing.ProcessingSystem/<SplitRange>d__34::MoveNext()
+FNDA:3,System.Boolean IndustrialProcessingSystem.Processing.ProcessingSystem/<SplitRange>d__34::MoveNext()
+DA:290,3
+DA:291,3
+DA:292,3
+DA:293,22
+DA:294,8
+DA:295,8
+DA:296,8
+DA:297,8
+DA:298,8
+DA:299,8
+DA:300,3
+BRDA:291,49,0,0
+BRDA:291,49,1,3
+BRDA:293,274,1,8
+BRDA:296,150,0,5
+BRDA:296,150,1,3
+BRDA:297,196,0,0
+BRDA:297,196,1,8
+BRDA:293,274,0,3
+FN:134,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem/<WorkerLoopAsync>d__27::MoveNext()
+FNDA:24,System.Void IndustrialProcessingSystem.Processing.ProcessingSystem/<WorkerLoopAsync>d__27::MoveNext()
+DA:135,24
+DA:136,42
+DA:137,33
+DA:139,33
+DA:140,33
+DA:143,18
+DA:144,18
+DA:145,18
+DA:146,0
+DA:147,18
+DA:149,18
+DA:150,18
+DA:151,12
+DA:152,0
+DA:153,0
+DA:154,0
+DA:155,0
+DA:156,18
+DA:157,13
+BRDA:136,489,1,33
+BRDA:145,226,0,0
+BRDA:145,226,1,18
+BRDA:136,489,0,13
+LF:275
+LH:259
+BRF:56
+BRH:47
+FNF:20
+FNH:20
+end_of_record
+SF:C:\Users\stefa\Downloads\IndustrialProcessingSystem\src\IndustrialProcessingSystem\Models\Job.cs
+FN:4,System.Guid IndustrialProcessingSystem.Models.Job::get_Id()
+FNDA:1334,System.Guid IndustrialProcessingSystem.Models.Job::get_Id()
+DA:5,1334
+FN:5,IndustrialProcessingSystem.Models.JobType IndustrialProcessingSystem.Models.Job::get_Type()
+FNDA:268,IndustrialProcessingSystem.Models.JobType IndustrialProcessingSystem.Models.Job::get_Type()
+DA:6,268
+FN:6,System.String IndustrialProcessingSystem.Models.Job::get_Payload()
+FNDA:458,System.String IndustrialProcessingSystem.Models.Job::get_Payload()
+DA:7,458
+FN:11,System.Int32 IndustrialProcessingSystem.Models.Job::get_Priority()
+FNDA:445,System.Int32 IndustrialProcessingSystem.Models.Job::get_Priority()
+DA:12,445
+LF:4
+LH:4
+BRF:0
+BRH:0
+FNF:4
+FNH:4
+end_of_record
+SF:C:\Users\stefa\Downloads\IndustrialProcessingSystem\src\IndustrialProcessingSystem\Models\JobEventArgs.cs
+FN:4,System.Guid IndustrialProcessingSystem.Models.JobEventArgs::get_JobId()
+FNDA:38,System.Guid IndustrialProcessingSystem.Models.JobEventArgs::get_JobId()
+DA:5,38
+FN:5,System.Int32 IndustrialProcessingSystem.Models.JobEventArgs::get_Result()
+FNDA:37,System.Int32 IndustrialProcessingSystem.Models.JobEventArgs::get_Result()
+DA:6,37
+FN:10,System.Boolean IndustrialProcessingSystem.Models.JobEventArgs::get_IsAborted()
+FNDA:21,System.Boolean IndustrialProcessingSystem.Models.JobEventArgs::get_IsAborted()
+DA:11,21
+LF:3
+LH:3
+BRF:0
+BRH:0
+FNF:3
+FNH:3
+end_of_record
+SF:C:\Users\stefa\Downloads\IndustrialProcessingSystem\src\IndustrialProcessingSystem\Models\JobHandle.cs
+FN:4,System.Guid IndustrialProcessingSystem.Models.JobHandle::get_Id()
+FNDA:220,System.Guid IndustrialProcessingSystem.Models.JobHandle::get_Id()
+DA:5,220
+FN:5,System.Threading.Tasks.Task`1<System.Int32> IndustrialProcessingSystem.Models.JobHandle::get_Result()
+FNDA:442,System.Threading.Tasks.Task`1<System.Int32> IndustrialProcessingSystem.Models.JobHandle::get_Result()
+DA:6,442
+LF:2
+LH:2
+BRF:0
+BRH:0
+FNF:2
+FNH:2
+end_of_record
+SF:C:\Users\stefa\Downloads\IndustrialProcessingSystem\src\IndustrialProcessingSystem\Config\SystemConfiguration.cs
+FN:7,System.Int32 IndustrialProcessingSystem.Config.SystemConfiguration::get_WorkerCount()
+FNDA:2,System.Int32 IndustrialProcessingSystem.Config.SystemConfiguration::get_WorkerCount()
+DA:8,2
+FN:8,System.Int32 IndustrialProcessingSystem.Config.SystemConfiguration::get_MaxQueueSize()
+FNDA:2,System.Int32 IndustrialProcessingSystem.Config.SystemConfiguration::get_MaxQueueSize()
+DA:9,2
+FN:9,System.Collections.Generic.List`1<IndustrialProcessingSystem.Models.Job> IndustrialProcessingSystem.Config.SystemConfiguration::get_InitialJobs()
+FNDA:7,System.Collections.Generic.List`1<IndustrialProcessingSystem.Models.Job> IndustrialProcessingSystem.Config.SystemConfiguration::get_InitialJobs()
+DA:10,7
+FN:12,IndustrialProcessingSystem.Config.SystemConfiguration IndustrialProcessingSystem.Config.SystemConfiguration::LoadFromXml(System.String)
+FNDA:1,IndustrialProcessingSystem.Config.SystemConfiguration IndustrialProcessingSystem.Config.SystemConfiguration::LoadFromXml(System.String)
+DA:13,1
+DA:14,1
+DA:15,1
+DA:17,1
+DA:18,1
+DA:19,1
+DA:20,1
+DA:21,1
+DA:23,1
+DA:24,1
+DA:25,1
+DA:26,7
+DA:27,2
+DA:28,2
+DA:29,2
+DA:30,2
+DA:31,2
+DA:32,2
+DA:33,2
+DA:34,2
+DA:35,2
+DA:36,1
+DA:38,1
+DA:39,1
+BRDA:15,15,0,0
+BRDA:15,15,1,1
+BRDA:24,127,0,1
+BRDA:26,307,1,2
+BRDA:26,307,0,1
+BRDA:24,127,1,1
+LF:27
+LH:27
+BRF:6
+BRH:5
+FNF:4
+FNH:4
+end_of_record

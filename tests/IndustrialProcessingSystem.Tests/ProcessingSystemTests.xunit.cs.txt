@@ -1,0 +1,9 @@
+// ──────────────────────────────────────────────────────────────────────────────
+// xUnit versions of the same tests.
+// To use: rename to ProcessingSystemTests.cs, replace the .csproj
+// with the xunit csproj below, then: dotnet test /p:CollectCoverage=true
+// ──────────────────────────────────────────────────────────────────────────────
+// <PackageReference Include="xunit" Version="2.7.0" />
+// <PackageReference Include="xunit.runner.visualstudio" Version="2.5.7" ... />
+// <PackageReference Include="coverlet.msbuild" Version="6.0.1" ... />
+// ──────────────────────────────────────────────────────────────────────────────

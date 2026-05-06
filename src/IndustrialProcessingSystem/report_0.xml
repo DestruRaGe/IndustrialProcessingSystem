@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report GeneratedAt="2026-05-06 09:20:16" Slot="0">
+  <CompletedByType>
+    <Type Name="Prime" Count="83" />
+    <Type Name="IO" Count="44" />
+  </CompletedByType>
+  <AverageExecutionTimeByType>
+    <Type Name="Prime" AvgMs="0.30" />
+    <Type Name="IO" AvgMs="972.28" />
+  </AverageExecutionTimeByType>
+  <FailedByType>
+    <Type Name="IO" Count="39" />
+  </FailedByType>
+</Report>
